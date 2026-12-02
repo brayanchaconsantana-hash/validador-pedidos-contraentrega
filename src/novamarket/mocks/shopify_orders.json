@@ -1,0 +1,191 @@
+[
+  {
+    "id": "NM-1001",
+    "_scenario": "CAMINO FELIZ - direccion exacta y cliente confirma",
+    "order_number": 1001,
+    "created_at": "2026-09-02T09:14:22-05:00",
+    "financial_status": "pending",
+    "currency": "COP",
+    "total_price": "189900.00",
+    "customer": { "first_name": "Laura", "last_name": "Jaimes", "phone": "+573114567890" },
+    "shipping_address": {
+      "address1": "Carrera 27 # 36-14",
+      "address2": "Apto 502",
+      "city": "Bucaramanga",
+      "province": "Santander",
+      "country_code": "CO",
+      "zip": "680002"
+    },
+    "line_items": [
+      { "sku": "NM-AUD-01", "title": "Audifonos Bluetooth Pro", "quantity": 1, "price": "189900.00", "variant_id": "v-778" }
+    ]
+  },
+  {
+    "id": "NM-1002",
+    "_scenario": "DIRECCION INEXISTENTE - Google devuelve ZERO_RESULTS",
+    "order_number": 1002,
+    "created_at": "2026-09-02T09:31:05-05:00",
+    "financial_status": "pending",
+    "currency": "COP",
+    "total_price": "89900.00",
+    "customer": { "first_name": "Homero", "last_name": "Simpson", "phone": "+573001112233" },
+    "shipping_address": {
+      "address1": "Calle Falsa 123",
+      "address2": "",
+      "city": "Springfield",
+      "province": "Santander",
+      "country_code": "CO",
+      "zip": "000000"
+    },
+    "line_items": [
+      { "sku": "NM-REL-02", "title": "Reloj Inteligente S8", "quantity": 1, "price": "89900.00", "variant_id": "v-441" }
+    ]
+  },
+  {
+    "id": "NM-1003",
+    "_scenario": "DIRECCION IMPRECISA - location_type APPROXIMATE (centroide de barrio)",
+    "order_number": 1003,
+    "created_at": "2026-09-02T10:02:47-05:00",
+    "financial_status": "pending",
+    "currency": "COP",
+    "total_price": "129900.00",
+    "customer": { "first_name": "Andres", "last_name": "Pineda", "phone": "+573125558899" },
+    "shipping_address": {
+      "address1": "Barrio Provenza",
+      "address2": "cerca al parque",
+      "city": "Bucaramanga",
+      "province": "Santander",
+      "country_code": "CO",
+      "zip": "680003"
+    },
+    "line_items": [
+      { "sku": "NM-CAM-03", "title": "Camara de Seguridad Wifi", "quantity": 1, "price": "129900.00", "variant_id": "v-902" }
+    ]
+  },
+  {
+    "id": "NM-1004",
+    "_scenario": "CLIENTE RECHAZA - responde que no hizo el pedido",
+    "order_number": 1004,
+    "created_at": "2026-09-02T10:20:11-05:00",
+    "financial_status": "pending",
+    "currency": "COP",
+    "total_price": "245000.00",
+    "customer": { "first_name": "Marcela", "last_name": "Rueda", "phone": "+573159990001" },
+    "shipping_address": {
+      "address1": "Calle 105 # 14-32",
+      "address2": "Casa 3",
+      "city": "Bogota",
+      "province": "Cundinamarca",
+      "country_code": "CO",
+      "zip": "110111"
+    },
+    "line_items": [
+      { "sku": "NM-ASP-04", "title": "Aspiradora Robot X2", "quantity": 1, "price": "245000.00", "variant_id": "v-115" }
+    ]
+  },
+  {
+    "id": "NM-1005",
+    "_scenario": "CLIENTE NO RESPONDE - se agota la ventana de espera",
+    "order_number": 1005,
+    "created_at": "2026-09-02T10:44:59-05:00",
+    "financial_status": "pending",
+    "currency": "COP",
+    "total_price": "74900.00",
+    "customer": { "first_name": "Julian", "last_name": "Ortiz", "phone": "+573007774455" },
+    "shipping_address": {
+      "address1": "Carrera 33 # 45-21",
+      "address2": "",
+      "city": "Bucaramanga",
+      "province": "Santander",
+      "country_code": "CO",
+      "zip": "680002"
+    },
+    "line_items": [
+      { "sku": "NM-LAM-05", "title": "Lampara LED RGB", "quantity": 2, "price": "37450.00", "variant_id": "v-330" }
+    ]
+  },
+  {
+    "id": "NM-1006",
+    "_scenario": "HUMAN-IN-THE-LOOP - falta el telefono del cliente",
+    "order_number": 1006,
+    "created_at": "2026-09-02T11:01:03-05:00",
+    "financial_status": "pending",
+    "currency": "COP",
+    "total_price": "159900.00",
+    "customer": { "first_name": "Diana", "last_name": "Castro", "phone": "" },
+    "shipping_address": {
+      "address1": "Carrera 27 # 36-14",
+      "address2": "Apto 201",
+      "city": "Bucaramanga",
+      "province": "Santander",
+      "country_code": "CO",
+      "zip": "680002"
+    },
+    "line_items": [
+      { "sku": "NM-FRE-06", "title": "Freidora de Aire 5L", "quantity": 1, "price": "159900.00", "variant_id": "v-620" }
+    ]
+  },
+  {
+    "id": "NM-1007",
+    "_scenario": "HUMAN-IN-THE-LOOP - la API de Google Maps falla (HTTP 500)",
+    "order_number": 1007,
+    "created_at": "2026-09-02T11:15:40-05:00",
+    "financial_status": "pending",
+    "currency": "COP",
+    "total_price": "99900.00",
+    "customer": { "first_name": "Sergio", "last_name": "Ramirez", "phone": "+573102223344" },
+    "shipping_address": {
+      "address1": "Avenida Quebrada Seca # 20-11",
+      "address2": "",
+      "city": "Bucaramanga",
+      "province": "Santander",
+      "country_code": "CO",
+      "zip": "680002"
+    },
+    "line_items": [
+      { "sku": "NM-TEC-07", "title": "Teclado Mecanico RGB", "quantity": 1, "price": "99900.00", "variant_id": "v-808" }
+    ]
+  },
+  {
+    "id": "NM-1008",
+    "_scenario": "FRAUDE SUTIL - la direccion existe pero geocodifica en otra ciudad",
+    "order_number": 1008,
+    "created_at": "2026-09-02T11:37:12-05:00",
+    "financial_status": "pending",
+    "currency": "COP",
+    "total_price": "310000.00",
+    "customer": { "first_name": "Camilo", "last_name": "Vargas", "phone": "+573014448899" },
+    "shipping_address": {
+      "address1": "Carrera 7 # 71-21",
+      "address2": "Torre B of. 902",
+      "city": "Medellin",
+      "province": "Antioquia",
+      "country_code": "CO",
+      "zip": "050001"
+    },
+    "line_items": [
+      { "sku": "NM-TAB-08", "title": "Tablet 11 pulgadas", "quantity": 1, "price": "310000.00", "variant_id": "v-950" }
+    ]
+  },
+  {
+    "id": "NM-1009",
+    "_scenario": "REVISION HUMANA - direccion precisa pero Google marca partial_match",
+    "order_number": 1009,
+    "created_at": "2026-09-02T11:52:30-05:00",
+    "financial_status": "pending",
+    "currency": "COP",
+    "total_price": "142000.00",
+    "customer": { "first_name": "Paola", "last_name": "Guerrero", "phone": "+573151112233" },
+    "shipping_address": {
+      "address1": "Carrera 15 # 100-43",
+      "address2": "Torre 2 Apto 301",
+      "city": "Bogota",
+      "province": "Cundinamarca",
+      "country_code": "CO",
+      "zip": "110111"
+    },
+    "line_items": [
+      { "sku": "NM-PLA-09", "title": "Plancha de Cabello Ceramica", "quantity": 1, "price": "142000.00", "variant_id": "v-661" }
+    ]
+  }
+]

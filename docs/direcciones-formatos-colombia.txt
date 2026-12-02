@@ -1,0 +1,70 @@
+# ---------------------------------------------------------------------------
+# SONDA DE FORMATOS - NOMENCLATURA COLOMBIANA
+#
+#   python main.py --calibrar docs/direcciones-formatos-colombia.txt
+#
+# QUE ES Y QUE NO ES
+#
+# NO son direcciones de tus clientes: tu tienda todavia no tiene pedidos.
+# Son vias reales de ciudades colombianas con numeros plausibles, elegidas
+# para cubrir las formas en que la gente escribe una direccion aqui.
+#
+# Responde una pregunta distinta a la del archivo `direcciones.txt`:
+#
+#   direcciones.txt  -> "pasan las direcciones DE MIS CLIENTES?"
+#   este archivo     -> "Google entiende la NOMENCLATURA colombiana?"
+#
+# La segunda es util cuando aun no tienes pedidos: si resulta que Google
+# devuelve GEOMETRIC_CENTER para casi toda direccion colombiana estandar, el
+# umbral no sirve para este mercado y hay que saberlo antes, no despues.
+#
+# La primera sigue siendo la que manda. Esta sonda no la reemplaza.
+#
+# Formato: direccion | ciudad declarada
+# ---------------------------------------------------------------------------
+
+# --- Nomenclatura estandar, ciudad por ciudad ------------------------------
+Carrera 27 # 36-14, Bucaramanga, Santander, CO | Bucaramanga
+Calle 36 # 27-14, Bucaramanga, Santander, CO | Bucaramanga
+Carrera 15 # 100-43, Bogota, Cundinamarca, CO | Bogota
+Calle 105 # 14-32, Bogota, Cundinamarca, CO | Bogota
+Calle 10 # 43-15, Medellin, Antioquia, CO | Medellin
+Carrera 43A # 18-20, Medellin, Antioquia, CO | Medellin
+Avenida 6N # 23-50, Cali, Valle del Cauca, CO | Cali
+Carrera 53 # 79-15, Barranquilla, Atlantico, CO | Barranquilla
+
+# --- Abreviaturas que usa todo el mundo ------------------------------------
+Cra 27 #36-14, Bucaramanga, Santander, CO | Bucaramanga
+Cl 36 No 27-14, Bucaramanga, Santander, CO | Bucaramanga
+Kra 33 # 45-21, Bucaramanga, Santander, CO | Bucaramanga
+Av Quebrada Seca # 20-11, Bucaramanga, Santander, CO | Bucaramanga
+
+# --- Vias con letra, bis, diagonal y transversal ---------------------------
+Carrera 27A # 36-14, Bucaramanga, Santander, CO | Bucaramanga
+Calle 45 Bis # 27-30, Bucaramanga, Santander, CO | Bucaramanga
+Diagonal 15 # 47-30, Bucaramanga, Santander, CO | Bucaramanga
+Transversal 93 # 53-48, Bogota, Cundinamarca, CO | Bogota
+
+# --- Complemento: apartamento, torre, conjunto -----------------------------
+Carrera 33 # 45-21 Apto 502, Bucaramanga, Santander, CO | Bucaramanga
+Carrera 15 # 100-43 Torre 2 Apto 301, Bogota, Cundinamarca, CO | Bogota
+Calle 10 # 43-15 Conjunto Residencial, Medellin, Antioquia, CO | Medellin
+
+# --- Con barrio, que es como habla la gente --------------------------------
+Calle 105 # 14-32, Barrio Usaquen, Bogota, Cundinamarca, CO | Bogota
+Carrera 33 # 45-21, Barrio Cabecera, Bucaramanga, Santander, CO | Bucaramanga
+Calle 10 # 43-15, El Poblado, Medellin, Antioquia, CO | Medellin
+
+# --- Lo que de verdad escriben en el formulario ----------------------------
+# Estas son las que suelen romper la compuerta. Si tu tasa de aceptacion baja
+# aqui pero no arriba, el problema no es Google: es tu formulario de checkout.
+cra27 36 14 bucaramanga | Bucaramanga
+Carrera 33 # 45-21, frente al parque, Bucaramanga, Santander, CO | Bucaramanga
+Calle 36 # 27-14, casa de dos pisos porton negro, Bucaramanga, CO | Bucaramanga
+
+# --- Casos que DEBEN rechazarse (control) ----------------------------------
+# Si alguna de estas pasa, el umbral esta demasiado flojo.
+Barrio Provenza, Bucaramanga, Santander, CO | Bucaramanga
+Vereda El Aburrido, Piedecuesta, Santander, CO | Piedecuesta
+Bucaramanga, Santander, CO | Bucaramanga
+Calle Falsa 123, Springfield, Santander, CO | Springfield

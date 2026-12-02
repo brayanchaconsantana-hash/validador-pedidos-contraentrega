@@ -1,0 +1,26 @@
+# ---------------------------------------------------------------------------
+# Novamarket AI Agents - Fase 1 (orquestacion determinista con mocks)
+# ---------------------------------------------------------------------------
+langgraph>=0.2.60
+langgraph-checkpoint>=2.0.9
+langgraph-checkpoint-sqlite>=2.0.0
+pydantic>=2.9.0
+python-dotenv>=1.0.1
+rich>=13.9.0
+tzdata>=2024.1        # zonas horarias: Windows no las trae
+
+# Servidor de webhooks (Shopify y WhatsApp)
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+
+# ---------------------------------------------------------------------------
+# Fase 2 - Conexion del LLM. Descomentar al enganchar el modelo real.
+# ---------------------------------------------------------------------------
+# langchain-anthropic>=0.3.0
+
+# ---------------------------------------------------------------------------
+# Fase 3 - APIs reales y despliegue multi-instancia.
+# ---------------------------------------------------------------------------
+# langgraph-checkpoint-postgres>=2.0.0   # reemplaza SqliteSaver
+# httpx>=0.27.0          # Shopify Admin API / WhatsApp Cloud API / Dropi
+# googlemaps>=4.10.0     # Google Maps Geocoding API

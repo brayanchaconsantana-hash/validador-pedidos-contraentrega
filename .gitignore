@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+# Cualquier copia o respaldo del .env lleva los mismos secretos adentro.
+.env.*
+!.env.example
+.pytest_cache/
+*.egg-info/
+
+# Bases de datos locales (checkpointer + registro de pedidos)
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+
+# Direcciones de clientes para calibrar: son datos personales.
+direcciones.txt
+
+# Registros del servidor: llevan nombre, direccion y telefono de clientes.
+logs/
+*.log
+
+# Enlace y QR del panel: llevan la clave de acceso dentro.
+panel-qr.png
+panel-enlace.txt
